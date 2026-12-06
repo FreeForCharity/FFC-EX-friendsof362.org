@@ -110,7 +110,10 @@ test.describe('Post-deploy smoke tests', () => {
     await expect(copyrightText).toContainText(testConfig.copyright.text)
 
     // Organization link in copyright
-    const orgLink = footer.getByRole('link', { name: testConfig.copyright.linkText })
+    const orgLink = footer.getByRole('link', {
+      name: testConfig.copyright.linkText,
+      exact: true,
+    })
     await expect(orgLink).toBeVisible()
     await expect(orgLink).toHaveAttribute('href', testConfig.copyright.linkUrl)
   })
