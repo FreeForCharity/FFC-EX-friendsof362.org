@@ -116,7 +116,7 @@ describe('Footer component', () => {
 
   it('should display freeforcharity.org link in copyright bar', () => {
     render(<Footer />)
-    const link = screen.getByText('https://freeforcharity.org')
+    const link = screen.getByText('Free For Charity', { selector: 'a' })
     expect(link.closest('a')).toHaveAttribute('href', 'https://freeforcharity.org')
   })
 
