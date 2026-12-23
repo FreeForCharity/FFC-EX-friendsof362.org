@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Cookie Policy | Free For Charity',
-  description: 'Cookie Policy for Free For Charity website',
+  title: 'Cookie Policy | Friends of Pack 362 Inc.',
+  description: 'Cookie Policy for Friends of Pack 362 Inc. website',
 }
 
 // Update this date when the policy changes
